@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="bgV" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2D4A"/>
+      <stop offset="100%" stop-color="#22688E"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bgV)"/>
+  <!-- Ballot box -->
+  <g transform="translate(185, 138)">
+    <rect x="0" y="34" width="230" height="148" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="3"/>
+    <!-- Tricolor stripe on ballot box -->
+    <rect x="3" y="88" width="224" height="14" fill="#FFFFFF"/>
+    <rect x="3" y="102" width="224" height="14" fill="#0039A6"/>
+    <rect x="3" y="116" width="224" height="14" fill="#D52B1E"/>
+    <rect x="-12" y="16" width="254" height="26" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+    <rect x="64" y="25" width="102" height="8" rx="4" fill="#0F2D4A"/>
+  </g>
+  <!-- Ballot paper going into slot -->
+  <g transform="translate(262, 42) rotate(-7)">
+    <rect x="0" y="0" width="92" height="122" rx="6" fill="#FFFFFF" stroke="#D4942A" stroke-width="2.5"/>
+    <rect x="14" y="18" width="64" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="14" y="32" width="48" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="28" y="54" width="36" height="36" rx="6" fill="#E8F7F0" stroke="#1B7A54" stroke-width="2.5"/>
+    <path d="M36,72 L44,80 L58,64" fill="none" stroke="#1B7A54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
